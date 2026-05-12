@@ -1,0 +1,74 @@
+{
+  "name": "email system",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "seconds"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        -256,
+        -16
+      ],
+      "id": "369c24f1-82e3-4812-a4e6-08f2a9d6f54e",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "fromEmail": "azharud27@gmail.com",
+        "toEmail": "azhardin588@gmail.com",
+        "subject": "hello kese ho",
+        "html": "n8n seekh lo",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        16,
+        -16
+      ],
+      "id": "db807fb4-5031-493e-bad4-7c1d86a41c62",
+      "name": "Send an Email",
+      "webhookId": "50c71766-103a-4a68-9c06-7144a19d07bd",
+      "credentials": {
+        "smtp": {
+          "id": "9deevgf7rqOQpN52",
+          "name": "SMTP account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "25bf1e37-3060-4f0a-9528-f3469496b483",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "67169d14a642976878fed6ada6e82bcafbf7dc87a6160b55d11989439e925651"
+  },
+  "id": "r9bOy2aZqs0Faz8K",
+  "tags": []
+}
